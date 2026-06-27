@@ -14,6 +14,8 @@ license: cc-by-4.0
 
 # 🔬 Detector de Melanoma - Aplicação Educacional
 
+# Acesso à aplicação online: <https://huggingface.co/spaces/FilipeSousa/melanoma-detector>
+
 ## Visão Geral
 
 Aplicação web para análise de lesões de pele utilizando **aprendizado profundo otimizado** (MobileNetV2 + Quantização Int8).
